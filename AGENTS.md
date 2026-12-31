@@ -1,3 +1,5 @@
+# AGENTS of the ESP8266-RTOS-SDK component project
+
 ## Build
 Builds are driven by the **ESP8266-IDF VS Code extension** (https://github.com/Dzantemir/ESP8266-IDF); its `launcher.py` invokes the toolchain. The extension's `python/launcher.py` lives under the editor's extensions folder. Locations:
 

@@ -1,4 +1,4 @@
-# DS1307 real-time clock(RTC) driver component for ESP8266-RTOS-SDK
+# DS1307 real-time clock(RTC) driver component for ESP8266_RTOS_SDK
 
 ## Installation
 
@@ -7,7 +7,7 @@ project's `components/` directory:
 
 ```bash
 cd <your-project>
-git submodule add https://github.com/larryli/esp-idf_ds1307 components/ds1307
+git submodule add -b esp8266 https://github.com/larryli/esp-idf_ds1307 components/ds1307
 git submodule update --init --recursive
 ```
 
